@@ -4,3 +4,5 @@ Em 1984, a Converse ainda dominava o basquete e a Nike buscava espaço no cenár
 A Nike previa que poderia faturar cerca de 3 milhões em quatro anos com o contrato. Porém, sua estratégia de marketing ousada mudou tudo. O Air Jordan 1 foi lançado em cores vermelha e preta, desafiando as regras da NBA que exigiam tênis brancos. Jordan usava o modelo proibido, e cada vez que entrava em quadra, a liga multava a Nike — mas a empresa aproveitou essa polêmica a seu favor. O resultado foi um sucesso estrondoso: em apenas um ano, a marca faturou mais de 126 milhões de dólares.
 
 Jordan não apenas revolucionou o marketing esportivo, como também salvou a Nike de uma crise financeira. Mesmo após sua aposentadoria, a marca Jordan continua sendo sinônimo de prestígio e sucesso, transformando qualquer produto que leva seu nome em um ícone cultural e comercial até os dias de hoje.
+
+Feito por Willian e Alan.
